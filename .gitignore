@@ -1,0 +1,20 @@
+# IDE files
+.idea/
+*.iml
+
+# Build files
+out/
+build/
+
+# Compiled files
+*.class
+*.o
+*.obj
+
+# Debug files
+*.exe
+*.dll
+
+# Operating system files
+.DS_Store
+Thumbs.db
